@@ -40,7 +40,7 @@ inputs:
     default: '.'
 runs:
   using: 'docker'
-  image: 'docker://ghcr.io/step-security/action-markdownlint:v0.33.0@sha256:3c7266b68367803f243389e639544412edcbd22d68b660865edab1b84ad4c2a7' #v0.33.0
+  image: 'docker://ghcr.io/step-security/action-markdownlint:v0.34.2@sha256:a35cb00a2ca922aa0036d28cb2a7124864335bc615395ce2a8b9877d6bf969c6' #v0.34.2
 branding:
   icon: 'zoom-in'
   color: 'purple'
